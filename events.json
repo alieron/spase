@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T10:37:57Z",
-    "window_start": "2026-12-15T10:37:57Z",
-    "window_end": "2026-12-29T10:37:57Z",
+    "generated_at": "2026-12-30T10:26:40Z",
+    "window_start": "2026-12-16T10:26:40Z",
+    "window_end": "2026-12-30T10:26:40Z",
     "retention_days": 14,
     "total_events": 0,
     "event_counts": {},
